@@ -1,0 +1,79 @@
+name: Bug report
+description: The rumble is wrong, too strong, missing, or the plugin does not load
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Before you start, check that only **one** rumble plugin is in your `plugins` folder
+        (remove the old `Truck_Controller_rumble.dll` and any other rumble/XInput driver).
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens?
+      description: Describe what you feel (or don't feel), and when it happens.
+      placeholder: e.g. Constant full-force rumble while driving, stops in the menu.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: false
+  - type: dropdown
+    id: game
+    attributes:
+      label: Game
+      options:
+        - Euro Truck Simulator 2
+        - American Truck Simulator
+        - Both
+    validations:
+      required: true
+  - type: input
+    id: game_version
+    attributes:
+      label: Game version
+      placeholder: e.g. 1.60
+    validations:
+      required: true
+  - type: input
+    id: plugin_version
+    attributes:
+      label: Plugin version
+      placeholder: e.g. V3.0
+    validations:
+      required: true
+  - type: input
+    id: controller
+    attributes:
+      label: Controller model
+      placeholder: e.g. Xbox Series controller, Afterglow wired, 8BitDo Ultimate
+    validations:
+      required: true
+  - type: input
+    id: other_plugins
+    attributes:
+      label: Other files in your plugins folder
+      placeholder: e.g. none / scs-telemetry.dll
+    validations:
+      required: false
+  - type: textarea
+    id: log
+    attributes:
+      label: Log lines
+      description: |
+        Set `log=1` under `[debug]` in `Truck_Controller_rumble_v3.ini`, drive for a bit, then paste the
+        `TruckHaptics V3` lines from `Documents\Euro Truck Simulator 2\game.log.txt` (or the ATS folder).
+      render: text
+    validations:
+      required: false
+  - type: textarea
+    id: ini
+    attributes:
+      label: Changed settings
+      description: Any values you changed in the .ini file (leave empty if none).
+      render: ini
+    validations:
+      required: false

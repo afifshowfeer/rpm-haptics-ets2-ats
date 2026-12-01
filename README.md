@@ -7,6 +7,9 @@
   <img src="https://img.shields.io/badge/ETS2-232F3E?style=for-the-badge&logo=steam&logoColor=white" alt="ETS2"/>
   <img src="https://img.shields.io/badge/ATS-232F3E?style=for-the-badge&logo=steam&logoColor=white" alt="ATS"/>
   <img src="https://img.shields.io/badge/XInput-Rumble-green?style=for-the-badge" alt="Rumble"/>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" alt="MIT License"/></a>
+
+  <p><strong>⭐ Enjoying it? <a href="#-support-the-project">Give the repo a star</a> — it helps other truckers find it!</strong></p>
 </div>
 
 <br>
@@ -89,6 +92,8 @@ Build with Visual Studio (any x64 DLL project, add the `.cpp` and `src/include`)
 zig c++ -target x86_64-windows-gnu -shared -O2 -std=c++17 -fno-exceptions -Wno-dll-attribute-on-redeclaration -Isrc/include src/truck_rumble_v3.cpp -o build/Truck_Controller_rumble_v3.dll -s
 ```
 
+Want to help? See [CONTRIBUTING.md](CONTRIBUTING.md). Found a bug? [Open an issue](../../issues/new/choose).
+
 ## 📝 Changelog
 
 ### V3.0 (Current)
@@ -112,6 +117,19 @@ zig c++ -target x86_64-windows-gnu -shared -O2 -std=c++17 -fno-exceptions -Wno-d
 ### V1.0
 - Original Python version
 
+## ⭐ Support the Project
+
+This plugin is free and made in my spare time. If you enjoy it, please help me out:
+
+- **⭐ Star this repository** (top right of the page). It takes one click and helps other ETS2 and ATS players find the plugin
+- **Share it** with your trucking friends, on Reddit, Discord or the SCS forums
+- **Report bugs or share your favourite settings** in the [issues](../../issues)
+
+Every star motivates me to keep improving it. Thank you! 🙏
+
+## 📄 License
+
+[MIT](LICENSE): free to use, change and share. The SCS Telemetry SDK headers in `src/include` belong to SCS Software and keep their own license.
 
 ---
 

@@ -1,0 +1,34 @@
+name: Feature or feel request
+description: Suggest a new effect, or a change to how something feels
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+      description: Describe the effect or change, and the driving situation it is for.
+      placeholder: e.g. A rumble when driving over the rumble strips at the road edge.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why?
+      description: What does it add, or what feels wrong today?
+    validations:
+      required: false
+  - type: input
+    id: controller
+    attributes:
+      label: Controller model
+      placeholder: e.g. Xbox Series controller
+    validations:
+      required: false
+  - type: textarea
+    id: ini
+    attributes:
+      label: Settings you tried
+      description: If you already tuned the .ini to get closer, paste the values here.
+      render: ini
+    validations:
+      required: false
