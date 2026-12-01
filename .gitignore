@@ -1,0 +1,5 @@
+# Build output: binaries are published as release assets, not committed
+build/
+*.lib
+*.pdb
+*.obj
